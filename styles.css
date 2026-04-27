@@ -1,0 +1,43 @@
+
+.red { color: red; }
+
+.blue { color: blue; }
+
+.big { font-size: 30px; }
+
+.small { font-size: 15px; }
+
+.bgyellow { background-color: yellow; }
+
+.bglight { background-color: lightgray; }
+
+.padding { padding: 10px; }
+
+.margin { margin: 10px; }
+
+.border { border: 2px solid black; }
+
+.borderdashed { border: 2px dashed black; }
+
+.round { border-radius: 10px; }
+
+.center { text-align: center; }
+
+.imgsmall { width: 200px; }
+
+.link { color: green; }
+
+.bald {
+    font-weight: bold;
+}
+.poh { font-style: italic;}
+.pid { text-decoration: underline ;}
+.right { text-align: right;}
+.left { text-align: left;}
+.vids { padding-left: 30px;}
+.crygl { border-radius: 20px;}
+.mini { width: 300px;}
+.kvadrat { width: 300px; height: 300px;}
+.circle { border-radius: 50%;}
+.pict-round-corner { border-radius: 10%; }
+.pict-background { background-image: url("images/5.jpg"); background-position: center; background-size: cover;}
